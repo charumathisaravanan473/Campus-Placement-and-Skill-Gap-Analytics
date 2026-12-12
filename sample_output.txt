@@ -1,0 +1,179 @@
++------------+---------------------+----------------------------------+------------+-----------------+-----------+
+| student_id | full_name           | dept_name                        | skills_met | skills_required | match_pct |
++------------+---------------------+----------------------------------+------------+-----------------+-----------+
+|         10 | Deepak Sundaram     | Computer Science and Engineering |          4 |               4 |       100 |
+|          4 | Gayathri Ramesh     | Computer Science and Engineering |          3 |               4 |        75 |
+|          9 | Jegan Narayanan     | Computer Science and Engineering |          3 |               4 |        75 |
+|         17 | Naveen Subramanian  | Information Technology           |          3 |               4 |        75 |
+|         25 | Revathi Subramanian | Information Technology           |          3 |               4 |        75 |
+|         11 | Uma Balaji          | Computer Science and Engineering |          3 |               4 |        75 |
+|         19 | Aarav Venkatesh     | Information Technology           |          2 |               4 |        50 |
+|          3 | Gayathri Venkatesh  | Computer Science and Engineering |          2 |               4 |        50 |
+|         12 | Harish Subramanian  | Computer Science and Engineering |          2 |               4 |        50 |
+|          7 | Jegan Selvam        | Computer Science and Engineering |          2 |               4 |        50 |
++------------+---------------------+----------------------------------+------------+-----------------+-----------+
++-----------------------+-------------------------------------+---------+------------------+-------------------+--------+
+| company_name          | role_title                          | applied | cleared_aptitude | cleared_technical | offers |
++-----------------------+-------------------------------------+---------+------------------+-------------------+--------+
+| Finserve Digital      | Software Engineer Trainee           |      19 |               13 |                 9 |      8 |
+| Voltedge Embedded     | Embedded Software Engineer          |      16 |               11 |                 7 |      6 |
+| CloudNest Systems     | Cloud Support Associate             |      19 |               10 |                 7 |      5 |
+| Mechatron Industries  | Graduate Engineer Trainee (Digital) |      16 |               10 |                 5 |      5 |
+| NovaSoft Technologies | Programmer Analyst Trainee          |      10 |                6 |                 3 |      2 |
+| NovaSoft Technologies | Associate Data Engineer             |       8 |                7 |                 4 |      2 |
+| Finserve Digital      | Backend Developer                   |       9 |                5 |                 2 |      1 |
+| Brightwave Analytics  | Data Analyst                        |       7 |                6 |                 4 |      1 |
+| CloudNest Systems     | DevOps Engineer                     |       5 |                4 |                 2 |      1 |
+| DataBridge Consulting | Business Technology Analyst         |      11 |                0 |                 0 |      0 |
+| PixelForge Labs       | Full Stack Developer                |       3 |                0 |                 0 |      0 |
+| Brightwave Analytics  | ML Engineer                         |       0 |                0 |                 0 |      0 |
++-----------------------+-------------------------------------+---------+------------------+-------------------+--------+
++------------+----------+--------+---------------+
+| round_name | attended | passed | pass_rate_pct |
++------------+----------+--------+---------------+
+| Aptitude   |      109 |     72 |          66.1 |
+| Technical  |       72 |     43 |          59.7 |
+| HR         |       43 |     31 |          72.1 |
++------------+----------+--------+---------------+
++-----------------+-------------------+------------------+
+| skill_name      | student_role_gaps | avg_levels_short |
++-----------------+-------------------+------------------+
+| SQL             |               247 |             2.81 |
+| Communication   |               167 |             2.75 |
+| Data Structures |               137 |             2.83 |
+| Java            |               123 |             2.86 |
+| Excel           |               118 |             2.82 |
+| Git             |                96 |             2.66 |
+| Python          |                95 |             2.14 |
+| Pandas          |                92 |             2.91 |
++-----------------+-------------------+------------------+
++----------------------------------+--------------+--------+----------------+-----------+
+| dept_name                        | applications | offers | offer_rate_pct | dept_rank |
++----------------------------------+--------------+--------+----------------+-----------+
+| Electronics and Communication    |           20 |      8 |           40.0 |         1 |
+| Mechanical Engineering           |           17 |      6 |           35.3 |         2 |
+| Information Technology           |           36 |      9 |           25.0 |         3 |
+| Computer Science and Engineering |           28 |      7 |           25.0 |         3 |
+| Electrical and Electronics       |            8 |      1 |           12.5 |         5 |
++----------------------------------+--------------+--------+----------------+-----------+
++-------------------+----------------------------------+------+
+| full_name         | dept_name                        | cgpa |
++-------------------+----------------------------------+------+
+| Uma Balaji        | Computer Science and Engineering | 9.80 |
+| Naveen Narayanan  | Computer Science and Engineering | 9.04 |
+| Jegan Narayanan   | Computer Science and Engineering | 8.65 |
+| Nithya Krishnan   | Computer Science and Engineering | 8.64 |
+| Anjali Murugan    | Computer Science and Engineering | 8.13 |
+| Revathi Murugan   | Electrical and Electronics       | 8.95 |
+| Revathi Selvam    | Electrical and Electronics       | 7.72 |
+| Meena Balaji      | Electronics and Communication    | 9.39 |
+| Manoj Venkatesh   | Electronics and Communication    | 8.75 |
+| Rahul Kumar       | Electronics and Communication    | 8.22 |
+| Meena Iyer        | Electronics and Communication    | 7.94 |
+| Ishwarya Sundaram | Electronics and Communication    | 7.59 |
++-------------------+----------------------------------+------+
++---------------------+----------------------------------+-----------------------+-------------------------------------+-------------+
+| full_name           | dept_name                        | company_name          | role_title                          | package_lpa |
++---------------------+----------------------------------+-----------------------+-------------------------------------+-------------+
+| Gayathri Venkatesh  | Computer Science and Engineering | CloudNest Systems     | DevOps Engineer                     |         8.0 |
+| Meena Balaji        | Electronics and Communication    | Finserve Digital      | Backend Developer                   |         7.5 |
+| Aarav Raj           | Computer Science and Engineering | Voltedge Embedded     | Embedded Software Engineer          |         6.5 |
+| Divya Kumar         | Electronics and Communication    | Voltedge Embedded     | Embedded Software Engineer          |         6.5 |
+| Gayathri Iyer       | Mechanical Engineering           | Voltedge Embedded     | Embedded Software Engineer          |         6.5 |
+| Manoj Iyer          | Information Technology           | Voltedge Embedded     | Embedded Software Engineer          |         6.5 |
+| Manoj Venkatesh     | Electronics and Communication    | Voltedge Embedded     | Embedded Software Engineer          |         6.5 |
+| Yuvaraj Selvam      | Electrical and Electronics       | Voltedge Embedded     | Embedded Software Engineer          |         6.5 |
+| Uma Raj             | Mechanical Engineering           | Brightwave Analytics  | Data Analyst                        |         6.0 |
+| Yuvaraj Subramanian | Information Technology           | NovaSoft Technologies | Associate Data Engineer             |         5.5 |
+| Anjali Murugan      | Computer Science and Engineering | Finserve Digital      | Software Engineer Trainee           |         4.5 |
+| Gayathri Krishnan   | Mechanical Engineering           | Finserve Digital      | Software Engineer Trainee           |         4.5 |
+| Gayathri Ramesh     | Computer Science and Engineering | CloudNest Systems     | Cloud Support Associate             |         4.5 |
+| Harish Selvam       | Information Technology           | CloudNest Systems     | Cloud Support Associate             |         4.5 |
+| Meena Iyer          | Electronics and Communication    | Finserve Digital      | Software Engineer Trainee           |         4.5 |
+| Meena Venkatesh     | Computer Science and Engineering | Finserve Digital      | Software Engineer Trainee           |         4.5 |
+| Naveen Selvam       | Information Technology           | CloudNest Systems     | Cloud Support Associate             |         4.5 |
+| Nithya Subramanian  | Electronics and Communication    | CloudNest Systems     | Cloud Support Associate             |         4.5 |
+| Pranav Ramesh       | Information Technology           | Finserve Digital      | Software Engineer Trainee           |         4.5 |
+| Uma Balaji          | Computer Science and Engineering | Finserve Digital      | Software Engineer Trainee           |         4.5 |
+| Yuvaraj Murugan     | Electronics and Communication    | Finserve Digital      | Software Engineer Trainee           |         4.5 |
+| Naveen Subramanian  | Information Technology           | Mechatron Industries  | Graduate Engineer Trainee (Digital) |         4.2 |
+| Aarav Venkatesh     | Information Technology           | NovaSoft Technologies | Programmer Analyst Trainee          |         4.0 |
++---------------------+----------------------------------+-----------------------+-------------------------------------+-------------+
++------------+--------------------+----------------------------------+------+----------+
+| student_id | full_name          | dept_name                        | cgpa | backlogs |
++------------+--------------------+----------------------------------+------+----------+
+|         12 | Harish Subramanian | Computer Science and Engineering | 6.56 |        0 |
+|          9 | Jegan Narayanan    | Computer Science and Engineering | 8.65 |        0 |
+|          5 | Naveen Narayanan   | Computer Science and Engineering | 9.04 |        1 |
+|         40 | Uma Kumar          | Electrical and Electronics       | 6.59 |        0 |
+|         42 | Tamil Kumar        | Electrical and Electronics       | 6.93 |        0 |
+|         38 | Revathi Murugan    | Electrical and Electronics       | 8.95 |        2 |
+|         28 | Pranav Murugan     | Electronics and Communication    | 6.64 |        2 |
+|         34 | Rahul Kumar        | Electronics and Communication    | 8.22 |        0 |
+|         22 | Sanjay Sundaram    | Information Technology           | 8.74 |        1 |
+|         45 | Naveen Sundaram    | Mechanical Engineering           | 9.48 |        0 |
++------------+--------------------+----------------------------------+------+----------+
++--------------------+---------------+----------------+
+| skill_name         | roles_needing | students_ready |
++--------------------+---------------+----------------+
+| SQL                |             7 |             13 |
+| Python             |             5 |             28 |
+| Communication      |             4 |              7 |
+| Data Structures    |             4 |             17 |
+| Java               |             3 |              8 |
+| Excel              |             3 |             10 |
+| Git                |             3 |             16 |
+| Problem Solving    |             3 |             18 |
+| Pandas             |             2 |              2 |
+| AWS                |             2 |              3 |
+| Cloud Fundamentals |             2 |              6 |
+| Power BI           |             2 |              6 |
+| Networking         |             2 |              7 |
+| Linux              |             2 |              9 |
+| JavaScript         |             2 |             21 |
+| Docker             |             1 |              4 |
+| C++                |             1 |              7 |
+| Machine Learning   |             1 |              9 |
+| React              |             1 |              9 |
+| Embedded C         |             1 |             16 |
++--------------------+---------------+----------------+
++------------+-----------------+-------------------+
+| drive_date | offers_that_day | cumulative_offers |
++------------+-----------------+-------------------+
+| 2026-08-10 |               4 |                 4 |
+| 2026-09-02 |               1 |                 5 |
+| 2026-09-20 |               6 |                11 |
+| 2026-10-08 |               9 |                20 |
+| 2026-10-25 |               6 |                26 |
+| 2026-11-05 |               5 |                31 |
++------------+-----------------+-------------------+
++-----------------------+-----------------------------+--------------------+-----------+
+| company_name          | role_title                  | full_name          | match_pct |
++-----------------------+-----------------------------+--------------------+-----------+
+| DataBridge Consulting | Business Technology Analyst | Gayathri Iyer      |         0 |
+| DataBridge Consulting | Business Technology Analyst | Ishwarya Sundaram  |         0 |
+| DataBridge Consulting | Business Technology Analyst | Meena Venkatesh    |         0 |
+| DataBridge Consulting | Business Technology Analyst | Naveen Subramanian |         0 |
+| DataBridge Consulting | Business Technology Analyst | Yuvaraj Selvam     |         0 |
+| PixelForge Labs       | Full Stack Developer        | Anjali Murugan     |        20 |
+| PixelForge Labs       | Full Stack Developer        | Meena Balaji       |        20 |
+| DataBridge Consulting | Business Technology Analyst | Aarav Raj          |        25 |
+| DataBridge Consulting | Business Technology Analyst | Gayathri Ramesh    |        25 |
+| DataBridge Consulting | Business Technology Analyst | Meena Iyer         |        25 |
+| DataBridge Consulting | Business Technology Analyst | Revathi Selvam     |        25 |
+| DataBridge Consulting | Business Technology Analyst | Sanjay Kumar       |        25 |
+| PixelForge Labs       | Full Stack Developer        | Sanjay Kumar       |        40 |
+| DataBridge Consulting | Business Technology Analyst | Uma Balaji         |        50 |
++-----------------------+-----------------------------+--------------------+-----------+
++------------+--------------+----------------+
+| match_band | applications | offer_rate_pct |
++------------+--------------+----------------+
+| 75-100%    |            7 |           71.4 |
+| 50-74%     |           20 |           45.0 |
+| below 50%  |           82 |           20.7 |
++------------+--------------+----------------+
++------+-------------+--------------+------+----------------------------+----------------------------+---------+-------------+------+-----------------------+
+| id   | select_type | table        | type | possible_keys              | key                        | key_len | ref         | rows | Extra                 |
++------+-------------+--------------+------+----------------------------+----------------------------+---------+-------------+------+-----------------------+
+|    1 | SIMPLE      | applications | ref  | idx_applications_role_stat | idx_applications_role_stat | 46      | const,const | 2    | Using index condition |
++------+-------------+--------------+------+----------------------------+----------------------------+---------+-------------+------+-----------------------+
